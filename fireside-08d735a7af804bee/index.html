@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爐邊會規劃</title>
+<meta name="claude:search" content="台大 EMBA 爐邊會的測試版規劃頁，給管理團隊討論用。內容有活動規則、2026 年 12 月到 2027 年 11 月的整體時程、三個主要畫面的範例，以及待確認事項。紫紅底色，主圖是七個人圍著火鍋的圓桌插圖。">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+:root{--bg:#2a0b23;--card:#3f1636;--card2:#54204a;--line:rgba(255,255,255,.16);--gold:#ffd58a;--ink:#fff4e2;--dim:#dcbccd;--ok:#6cc58a;--warn:#f0a35e;--bad:#ff8f87}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 'Noto Sans TC',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--gold)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 12px;padding:12px 16px 6px;border-bottom:1px solid var(--line);max-width:760px;margin:auto}
+.brand{font-weight:900;font-size:20px;color:var(--gold);text-decoration:none;line-height:1.25}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--dim)}
+nav{display:flex;margin:0 -8px}
+nav a{padding:10px 8px;font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav a.on{color:var(--gold);font-weight:700}
+main{max-width:760px;margin:auto;padding:20px 16px 48px}
+h1{font-size:26px;line-height:1.35;margin:4px 0 12px}
+h2{font-size:20px;margin:0 0 10px}
+.dim{color:var(--dim)}
+.small{font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:16px 0}
+.card.hot{border-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border:1px solid var(--gold);border-radius:10px;background:var(--gold);color:#14100a;font:700 17px/1.3 'Noto Sans TC',system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.full{width:100%}
+.btn.alt{background:transparent;color:var(--gold)}
+.btn.sm{min-height:44px;padding:6px 12px;font-size:15px}
+.btn.line{background:#06c755;border-color:#06c755;color:#04200f}
+.btn:disabled{opacity:.5}
+:focus-visible{outline:3px solid #8ec5ff;outline-offset:2px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:0 0 14px;padding:3px}
+.tabs button{flex:none;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 16px 'Noto Sans TC',system-ui,sans-serif;cursor:pointer}
+.tabs button.on{background:var(--gold);color:#14100a;border-color:var(--gold);font-weight:700}
+.big{font-size:34px;font-weight:900;line-height:1.2}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;border:1px solid currentColor;font-size:14px;white-space:nowrap}
+.tag.done{color:var(--ok)}
+.tag.booked{color:var(--gold)}
+.tag.none{color:var(--warn)}
+.tag.rejected{color:var(--bad)}
+.person{padding:14px 0;border-top:1px solid var(--line)}
+.person:first-of-type{border-top:0}
+.person b{font-size:18px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+label{display:block;font-weight:700;margin:16px 0 6px}
+label .dim{font-weight:400;font-size:15px}
+input,select{width:100%;min-width:0;min-height:48px;padding:10px 12px;border-radius:10px;border:1px solid #a87a9c;background:var(--card2);color:var(--ink);font:400 17px 'Noto Sans TC',system-ui,sans-serif;color-scheme:dark}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400}
+.check input{width:24px;min-height:24px;height:24px;flex:none;margin:2px 0 0;accent-color:var(--gold)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.err{color:var(--bad);font-weight:700;margin:10px 0}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.nums b{display:block;font-size:28px;line-height:1.2}
+summary{cursor:pointer;min-height:44px;padding:8px 0;color:var(--gold)}
+ol,ul{padding-left:1.3em;margin:8px 0}
+#demo{position:sticky;bottom:0;background:#33270f;border-top:2px solid var(--gold);font-size:14px}
+#demo:empty{display:none}
+#demo>div{max-width:760px;margin:auto;padding:8px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#demo p{grid-column:1/-1;margin:0}
+#demo select{min-height:44px;font-size:15px;padding:6px 8px}
+#toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:var(--ok);color:#06210f;font-weight:700;padding:10px 18px;border-radius:10px;max-width:90vw}
+#toast:empty{display:none}
+
+/* 首頁與管理團隊預覽頁 */
+.wide main{max-width:none;padding:0}
+.wide{overflow-x:clip}
+.wide .in{max-width:1180px;margin:auto}
+.wide h1,.wide h2{font-family:'LXGW WenKai TC','Noto Sans TC',serif;font-weight:700;line-height:1.1;text-wrap:balance}
+.wide h2{font-size:clamp(32px,5vw,44px);margin:0 0 20px}
+.wide h3{font-size:20px;margin:12px 0 6px}
+.wide p{margin:0 0 12px;max-width:36em}
+.band,.hero{padding:clamp(40px,6vw,76px) max(5vw,16px)}
+.beta{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;align-items:center;padding:10px 16px;background:#ffd58a;color:#3b1230;font-size:15px;line-height:1.5}
+.beta b{background:#3b1230;color:#ffd58a;border-radius:6px;padding:2px 10px}
+.hero{background:#3b1230;padding-block:clamp(20px,3vw,40px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:24px}
+.hero h1{font-size:clamp(60px,10vw,116px);margin:0 0 16px;color:#fff4e2}
+.hero .lead{font-size:clamp(20px,2.600vw,26px);line-height:1.45;color:#ffd58a}
+.hero .card{background:#fff4e2;border:0;color:#3b1230;max-width:420px}
+.hero .card .dim{color:#6d4660}
+.hero .err{color:#a8200d}
+.table{width:112%;margin:0 -6%;display:block}
+.table text{font-family:'Noto Sans TC',sans-serif}
+.steam path{animation:up 4s ease-in-out infinite alternate}
+.steam path:nth-child(2){animation-delay:-1.500s}
+@keyframes up{to{transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){.steam path{animation:none}}
+.facts{background:#ff6b4a;color:#2b0b1f;padding-block:22px}
+.facts dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0}
+.facts dt{font-size:16px;font-weight:500}
+.facts dd{margin:0;font-size:clamp(40px,6vw,64px);font-weight:900;line-height:1.1}
+.facts small{font-size:20px;margin-left:4px}
+.how{background:#54204a}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.three svg{width:100%;max-width:320px;display:block}
+.safe{margin:28px 0 0!important;color:#ffd58a}
+.when{background:#fff4e2;color:#3b1230}
+.axis{position:relative;height:26px;margin-left:34%;font-size:14px;color:#6d4660}
+.axis span{position:absolute;white-space:nowrap}
+.plan{list-style:none;margin:0;padding:0}
+.plan li{display:grid;grid-template-columns:34% minmax(0,1fr);border-top:1px solid #e3c9b8;padding:12px 0;align-items:center}
+.plan b{display:block;font-size:18px;line-height:1.4}
+.plan span{color:#a8321b;font-weight:700}
+.plan p{grid-column:2;margin:6px 0 0;font-size:16px;color:#5a3350}
+.track{position:relative;height:24px}
+.track u{position:absolute;top:-12px;bottom:-4px;width:1px;background:#ecd6c6}
+.track i{position:absolute;top:2px;height:20px;min-width:12px;border-radius:6px;background:#8d5b86}
+.track i.key{background:#ff6b4a}
+.see{background:#3b1230}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.phones figure{margin:0}
+.phone{background:#170a1c;border-radius:34px;padding:12px;max-width:300px;margin:auto;box-shadow:0 18px 0 -6px #2a0b23}
+.screen{background:#fff4e2;color:#3b1230;border-radius:24px;padding:22px 16px;height:430px;overflow:hidden;font-size:15px;line-height:1.5}
+.screen small{font-size:14px}
+.screen strong{display:block;font-size:32px;line-height:1.2}
+.screen em{display:inline-block;font-style:normal;font-weight:700;margin:6px 0 10px;color:#a8321b}
+.screen .g{display:block;background:#06c755;color:#04200f;font-weight:700;text-align:center;border-radius:10px;padding:10px}
+.screen p{border-top:1px solid #e3c9b8;padding:10px 0;margin:10px 0 0}
+.screen p i{font-style:normal;font-size:13px;border:1px solid #a8321b;color:#a8321b;border-radius:99px;padding:0 8px;margin-left:8px}
+.screen p span{display:block;width:max-content;color:#a8321b;font-weight:700;border:1px solid #a8321b;border-radius:8px;padding:2px 10px;margin-top:6px}
+.screen q,.screen s{display:block;width:max-content;max-width:92%;text-decoration:none;quotes:none;border-radius:14px;padding:8px 12px;margin-bottom:10px}
+.screen q{background:#06c755;color:#04200f;margin-left:auto}
+.screen s{background:#f3d9c6}
+.screen .n{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center;margin-top:8px}
+.screen .n b{background:#f3d9c6;border-radius:10px;padding:8px 0;font-size:26px;line-height:1.1}
+.screen .n u{font-size:13px;font-weight:500;text-decoration:none}
+.phones figcaption{max-width:300px;margin:22px auto 0;color:#f0d9e4}
+.phones figcaption b{display:block;font-size:19px;color:#fff4e2}
+.team{background:#ffd58a;color:#3b1230}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.team li{margin-bottom:10px}
+.foot{background:#2a0b23;color:#e2c4d5;text-align:center;padding:22px 16px;font-size:15px}
+@media(max-width:760px){
+  .hero .in,.three,.phones,.cols{grid-template-columns:minmax(0,1fr)}
+  .hero .in{gap:8px}
+  .facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .axis{margin-left:0;font-size:13px}
+  .axis span:nth-child(even){display:none}
+  .plan li{grid-template-columns:minmax(0,1fr);gap:8px}
+  .plan li>div:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px}
+  .plan p{grid-column:1;margin:0}
+  .track u{top:0;bottom:0}
+  .screen{height:auto;min-height:340px}
+}
+
+body{background:#3b1230}
+</style></head><body class="wide"><main><div class="beta"><b>測試版</b><span>這是規劃草案，供管理團隊討論。尚未開放報名，示範畫面裡的姓名和回報都是假資料。</span></div>
+    <section class="hero"><div class="in"><div class="say"><h1>爐邊會</h1><p class="lead">每個月，和另外六位同學圍一張桌子。</p><p>2027 年 4 月到 10 月，每月聚餐一次，共 7 次。每次重新分爐，認識新的爐友。</p><p><a class="btn" href="#plan">看整體時程</a></p></div><svg class="table" viewBox="0 0 640 640" role="img" aria-label="七個人圍坐圓桌吃火鍋，其中一位是這個月的爐主">
+    <defs><radialGradient id="glow"><stop offset="0" stop-color="#ffb35c" stop-opacity=".75"/><stop offset=".55" stop-color="#ff6b4a" stop-opacity=".28"/><stop offset="1" stop-color="#ff6b4a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="wood"><stop offset=".25" stop-color="#f6b56c"/><stop offset="1" stop-color="#b8603a"/></radialGradient><clipPath id="pot"><circle cx="320" cy="320" r="66"/></clipPath></defs>
+    <circle cx="320" cy="320" r="318" fill="url(#glow)"/><g transform="rotate(0 320 320)">
+    <path d="M262 92c4-34 28-46 58-46s54 12 58 46c-8 16-24 14-30 34l-10-4c0-18 2-20-18-20s-18 2-18 20l-10 4c-6-20-22-18-30-34z" fill="#ff6b4a"/>
+    <path d="M320 46c30 0 54 12 58 46-8 16-24 14-30 34l-10-4c0-18 2-20-18-20z" fill="#1a0820" opacity=".18"/>
+    <circle cx="320" cy="68" r="25" fill="#2a1a22"/><path d="M303 80a22 22 0 0 0 34 0" fill="none" stroke="#ffd9a0" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+    </g><g transform="rotate(51.42857142857143 320 320)">
+    <path d="M262 92c4-34 28-46 58-46s54 12 58 46c-8 16-24 14-30 34l-10-4c0-18 2-20-18-20s-18 2-18 20l-10 4c-6-20-22-18-30-34z" fill="#6fa8a0"/>
+    <path d="M320 46c30 0 54 12 58 46-8 16-24 14-30 34l-10-4c0-18 2-20-18-20z" fill="#1a0820" opacity=".18"/>
+    <circle cx="320" cy="68" r="25" fill="#4a2f28"/><path d="M303 80a22 22 0 0 0 34 0" fill="none" stroke="#ffd9a0" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+    </g><g transform="rotate(102.85714285714286 320 320)">
+    <path d="M262 92c4-34 28-46 58-46s54 12 58 46c-8 16-24 14-30 34l-10-4c0-18 2-20-18-20s-18 2-18 20l-10 4c-6-20-22-18-30-34z" fill="#f2c14e"/>
+    <path d="M320 46c30 0 54 12 58 46-8 16-24 14-30 34l-10-4c0-18 2-20-18-20z" fill="#1a0820" opacity=".18"/>
+    <circle cx="320" cy="68" r="25" fill="#1f1a26"/><path d="M303 80a22 22 0 0 0 34 0" fill="none" stroke="#ffd9a0" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+    </g><g transform="rotate(154.28571428571428 320 320)">
+    <path d="M262 92c4-34 28-46 58-46s54 12 58 46c-8 16-24 14-30 34l-10-4c0-18 2-20-18-20s-18 2-18 20l-10 4c-6-20-22-18-30-34z" fill="#8b7fc7"/>
+    <path d="M320 46c30 0 54 12 58 46-8 16-24 14-30 34l-10-4c0-18 2-20-18-20z" fill="#1a0820" opacity=".18"/>
+    <circle cx="320" cy="68" r="25" fill="#6b6470"/><path d="M303 80a22 22 0 0 0 34 0" fill="none" stroke="#ffd9a0" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+    </g><g transform="rotate(205.71428571428572 320 320)">
+    <path d="M262 92c4-34 28-46 58-46s54 12 58 46c-8 16-24 14-30 34l-10-4c0-18 2-20-18-20s-18 2-18 20l-10 4c-6-20-22-18-30-34z" fill="#e58fa3"/>
+    <path d="M320 46c30 0 54 12 58 46-8 16-24 14-30 34l-10-4c0-18 2-20-18-20z" fill="#1a0820" opacity=".18"/>
+    <circle cx="320" cy="68" r="25" fill="#33222a"/><path d="M303 80a22 22 0 0 0 34 0" fill="none" stroke="#ffd9a0" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+    </g><g transform="rotate(257.14285714285717 320 320)">
+    <path d="M262 92c4-34 28-46 58-46s54 12 58 46c-8 16-24 14-30 34l-10-4c0-18 2-20-18-20s-18 2-18 20l-10 4c-6-20-22-18-30-34z" fill="#5d8fc4"/>
+    <path d="M320 46c30 0 54 12 58 46-8 16-24 14-30 34l-10-4c0-18 2-20-18-20z" fill="#1a0820" opacity=".18"/>
+    <circle cx="320" cy="68" r="25" fill="#251c2c"/><path d="M303 80a22 22 0 0 0 34 0" fill="none" stroke="#ffd9a0" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+    </g><g transform="rotate(308.57142857142856 320 320)">
+    <path d="M262 92c4-34 28-46 58-46s54 12 58 46c-8 16-24 14-30 34l-10-4c0-18 2-20-18-20s-18 2-18 20l-10 4c-6-20-22-18-30-34z" fill="#c98a5b"/>
+    <path d="M320 46c30 0 54 12 58 46-8 16-24 14-30 34l-10-4c0-18 2-20-18-20z" fill="#1a0820" opacity=".18"/>
+    <circle cx="320" cy="68" r="25" fill="#54382c"/><path d="M303 80a22 22 0 0 0 34 0" fill="none" stroke="#ffd9a0" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+    </g>
+    <circle cx="328" cy="332" r="204" fill="#14061a" opacity=".5"/><circle cx="320" cy="320" r="204" fill="#8a3f28"/><circle cx="320" cy="320" r="196" fill="url(#wood)"/>
+    <g fill="none" stroke="#9c4c2e" stroke-opacity=".35" stroke-width="2"><circle cx="320" cy="320" r="178"/><circle cx="320" cy="320" r="112"/></g>
+    <g transform="rotate(0 320 320)">
+    <circle cx="323" cy="169" r="25" fill="#6b2f1d" opacity=".45"/><circle cx="320" cy="164" r="25" fill="#fff4e2"/><circle cx="320" cy="164" r="18" fill="#e9a37f"/>
+    <path d="M356 142l-6 48M363 143l-6 48" stroke="#7a2c1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="277" cy="172" r="10" fill="#ffe3ad"/><circle cx="277" cy="172" r="6.500" fill="#c4553a"/></g><g transform="rotate(51.42857142857143 320 320)">
+    <circle cx="323" cy="169" r="25" fill="#6b2f1d" opacity=".45"/><circle cx="320" cy="164" r="25" fill="#fff4e2"/><circle cx="320" cy="164" r="18" fill="#f3dcbc"/>
+    <path d="M356 142l-6 48M363 143l-6 48" stroke="#7a2c1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="277" cy="172" r="10" fill="#ffe3ad"/><circle cx="277" cy="172" r="6.500" fill="#c4553a"/></g><g transform="rotate(102.85714285714286 320 320)">
+    <circle cx="323" cy="169" r="25" fill="#6b2f1d" opacity=".45"/><circle cx="320" cy="164" r="25" fill="#fff4e2"/><circle cx="320" cy="164" r="18" fill="#f3dcbc"/>
+    <path d="M356 142l-6 48M363 143l-6 48" stroke="#7a2c1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="277" cy="172" r="10" fill="#ffe3ad"/><circle cx="277" cy="172" r="6.500" fill="#c4553a"/></g><g transform="rotate(154.28571428571428 320 320)">
+    <circle cx="323" cy="169" r="25" fill="#6b2f1d" opacity=".45"/><circle cx="320" cy="164" r="25" fill="#fff4e2"/><circle cx="320" cy="164" r="18" fill="#e9a37f"/>
+    <path d="M356 142l-6 48M363 143l-6 48" stroke="#7a2c1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="277" cy="172" r="10" fill="#ffe3ad"/><circle cx="277" cy="172" r="6.500" fill="#c4553a"/></g><g transform="rotate(205.71428571428572 320 320)">
+    <circle cx="323" cy="169" r="25" fill="#6b2f1d" opacity=".45"/><circle cx="320" cy="164" r="25" fill="#fff4e2"/><circle cx="320" cy="164" r="18" fill="#f3dcbc"/>
+    <path d="M356 142l-6 48M363 143l-6 48" stroke="#7a2c1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="277" cy="172" r="10" fill="#ffe3ad"/><circle cx="277" cy="172" r="6.500" fill="#c4553a"/></g><g transform="rotate(257.14285714285717 320 320)">
+    <circle cx="323" cy="169" r="25" fill="#6b2f1d" opacity=".45"/><circle cx="320" cy="164" r="25" fill="#fff4e2"/><circle cx="320" cy="164" r="18" fill="#f3dcbc"/>
+    <path d="M356 142l-6 48M363 143l-6 48" stroke="#7a2c1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="277" cy="172" r="10" fill="#ffe3ad"/><circle cx="277" cy="172" r="6.500" fill="#c4553a"/></g><g transform="rotate(308.57142857142856 320 320)">
+    <circle cx="323" cy="169" r="25" fill="#6b2f1d" opacity=".45"/><circle cx="320" cy="164" r="25" fill="#fff4e2"/><circle cx="320" cy="164" r="18" fill="#e9a37f"/>
+    <path d="M356 142l-6 48M363 143l-6 48" stroke="#7a2c1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="277" cy="172" r="10" fill="#ffe3ad"/><circle cx="277" cy="172" r="6.500" fill="#c4553a"/></g>
+    <g transform="rotate(26 320 320)"><ellipse cx="323" cy="217" rx="27" ry="17" fill="#6b2f1d" opacity=".4"/><ellipse cx="320" cy="213" rx="27" ry="17" fill="#fff4e2"/><path d="M302 214q8-14 18-4 8-12 18 2-6 12-18 8-12 6-18-6z" fill="#5f9e55"/></g><g transform="rotate(77 320 320)"><ellipse cx="323" cy="217" rx="27" ry="17" fill="#6b2f1d" opacity=".4"/><ellipse cx="320" cy="213" rx="27" ry="17" fill="#f7d9c4"/><path d="M303 216q5-12 12-3 5-11 12-2 5-9 11 3-8 8-18 6-11 4-17-4z" fill="#e0655a"/><path d="M308 214q5-4 7 1M320 213q5-4 7 1" stroke="#ffd9d0" stroke-width="2.500" fill="none"/></g><g transform="rotate(129 320 320)"><ellipse cx="323" cy="217" rx="27" ry="17" fill="#6b2f1d" opacity=".4"/><ellipse cx="320" cy="213" rx="27" ry="17" fill="#fff4e2"/><circle cx="310" cy="213" r="8" fill="#f4c542"/><circle cx="326" cy="211" r="8" fill="#f4c542"/><circle cx="310" cy="213" r="3" fill="#fff1c4"/><circle cx="326" cy="211" r="3" fill="#fff1c4"/></g><g transform="rotate(180 320 320)"><ellipse cx="323" cy="217" rx="27" ry="17" fill="#6b2f1d" opacity=".4"/><ellipse cx="320" cy="213" rx="27" ry="17" fill="#f7d9c4"/><path d="M302 214q8-14 18-4 8-12 18 2-6 12-18 8-12 6-18-6z" fill="#5f9e55"/></g><g transform="rotate(232 320 320)"><ellipse cx="323" cy="217" rx="27" ry="17" fill="#6b2f1d" opacity=".4"/><ellipse cx="320" cy="213" rx="27" ry="17" fill="#fff4e2"/><path d="M303 216q5-12 12-3 5-11 12-2 5-9 11 3-8 8-18 6-11 4-17-4z" fill="#e0655a"/><path d="M308 214q5-4 7 1M320 213q5-4 7 1" stroke="#ffd9d0" stroke-width="2.500" fill="none"/></g><g transform="rotate(284 320 320)"><ellipse cx="323" cy="217" rx="27" ry="17" fill="#6b2f1d" opacity=".4"/><ellipse cx="320" cy="213" rx="27" ry="17" fill="#f7d9c4"/><circle cx="310" cy="213" r="8" fill="#f4c542"/><circle cx="326" cy="211" r="8" fill="#f4c542"/><circle cx="310" cy="213" r="3" fill="#fff1c4"/><circle cx="326" cy="211" r="3" fill="#fff1c4"/></g><g transform="rotate(334 320 320)"><ellipse cx="323" cy="217" rx="27" ry="17" fill="#6b2f1d" opacity=".4"/><ellipse cx="320" cy="213" rx="27" ry="17" fill="#fff4e2"/><path d="M303 216q5-12 12-3 5-11 12-2 5-9 11 3-8 8-18 6-11 4-17-4z" fill="#e0655a"/><path d="M308 214q5-4 7 1M320 213q5-4 7 1" stroke="#ffd9d0" stroke-width="2.500" fill="none"/></g>
+    <circle cx="326" cy="329" r="80" fill="#6b2f1d" opacity=".5"/><path d="M236 306h168v28H236z" fill="#4d4452"/><circle cx="320" cy="320" r="76" fill="#cfc6cf"/><circle cx="320" cy="320" r="70" fill="#776c7c"/>
+    <g clip-path="url(#pot)"><path d="M254 254h132v132H254z" fill="#fbe6c3"/><path d="M320 254a33 33 0 0 1 0 66 33 33 0 0 0 0 66h-70V254z" fill="#d93a24"/>
+    <path d="M320 254a33 33 0 0 1 0 66 33 33 0 0 0 0 66" fill="none" stroke="#a59aa8" stroke-width="5"/>
+    <g fill="#ff8a5c"><circle cx="284" cy="296" r="9"/><circle cx="300" cy="284" r="5"/><circle cx="276" cy="336" r="6"/></g><circle cx="293" cy="326" r="10" fill="#f8ead4"/><circle cx="284" cy="352" r="8" fill="#f8ead4"/>
+    <path d="M340 336q12-14 24 0-4 14-14 10-10 4-10-10z" fill="#6bab5c"/><circle cx="362" cy="304" r="10" fill="#f4c542"/><circle cx="362" cy="304" r="4" fill="#fff1c4"/><circle cx="345" cy="362" r="8" fill="#e8a98c"/></g>
+    <g class="steam" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"><path d="M296 300q-14-18 0-34t0-34"/><path d="M322 292q-14-18 0-34t0-34"/><path d="M348 300q-14-18 0-34t0-34"/></g>
+    <g><path d="M388 34h148a20 20 0 0 1 20 20v8a20 20 0 0 1-20 20H388l-28-14z" fill="#fff4e2"/><text x="458" y="66" text-anchor="middle" font-size="23" font-weight="700" fill="#3b1230">這個月的爐主</text></g></svg></div></section>
+    <section class="band facts"><div class="in"><dl><div><dt>預計參加</dt><dd>238<small>人</small></dd></div><div><dt>每月分成</dt><dd>34<small>爐</small></dd></div><div><dt>每爐</dt><dd>7<small>人</small></dd></div><div><dt>每人當爐主</dt><dd>1<small>次</small></dd></div></dl></div></section>
+    <section class="band how"><div class="in"><h2>怎麼進行</h2><div class="three">
+      <div><svg viewBox="0 0 280 150" aria-hidden="true"><ellipse cx="68" cy="104" rx="54" ry="20" fill="#c9713f"/><ellipse cx="68" cy="99" rx="54" ry="20" fill="#f6b56c"/><ellipse cx="212" cy="104" rx="54" ry="20" fill="#c9713f"/><ellipse cx="212" cy="99" rx="54" ry="20" fill="#f6b56c"/><path d="M21 82q0-20 17-20t17 20z" fill="#6fa8a0"/><circle cx="38" cy="48" r="12" fill="#ffd9b0"/><path d="M25 48q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#2a1a22"/><path d="M51 74q0-20 17-20t17 20z" fill="#ff6b4a"/><circle cx="68" cy="40" r="12" fill="#ffd9b0"/><path d="M55 40q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#2a1a22"/><path d="M81 82q0-20 17-20t17 20z" fill="#f2c14e"/><circle cx="98" cy="48" r="12" fill="#ffd9b0"/><path d="M85 48q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#2a1a22"/><path d="M165 82q0-20 17-20t17 20z" fill="#8b7fc7"/><circle cx="182" cy="48" r="12" fill="#ffd9b0"/><path d="M169 48q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#2a1a22"/><path d="M195 74q0-20 17-20t17 20z" fill="#e58fa3"/><circle cx="212" cy="40" r="12" fill="#ffd9b0"/><path d="M199 40q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#6b6470"/><path d="M225 82q0-20 17-20t17 20z" fill="#5d8fc4"/><circle cx="242" cy="48" r="12" fill="#ffd9b0"/><path d="M229 48q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#2a1a22"/><path d="M112 22q28-20 56 0M168 128q-28 20-56 0" fill="none" stroke="#ffd58a" stroke-width="5" stroke-linecap="round"/><path d="M160 10l12 14-18 2zM120 140l-12-14 18-2z" fill="#ffd58a"/></svg><h3>每月換一批爐友</h3><p>系統一次排好 7 個月，盡量不重複同爐，也盡量安排不同屆。</p></div>
+      <div><svg viewBox="0 0 280 150" aria-hidden="true"><path d="M20 126h240" stroke="#8d5b86" stroke-width="3"/><path d="M15 122q0-20 17-20t17 20z" fill="#6fa8a0"/><circle cx="32" cy="88" r="12" fill="#ffd9b0"/><path d="M19 88q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#2a1a22"/><path d="M51 122q0-20 17-20t17 20z" fill="#f2c14e"/><circle cx="68" cy="88" r="12" fill="#ffd9b0"/><path d="M55 88q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#4a2f28"/><path d="M123 122q0-20 17-20t17 20z" fill="#8b7fc7"/><circle cx="140" cy="88" r="12" fill="#ffd9b0"/><path d="M127 88q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#6b6470"/><path d="M159 122q0-20 17-20t17 20z" fill="#e58fa3"/><circle cx="176" cy="88" r="12" fill="#ffd9b0"/><path d="M163 88q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#33222a"/><path d="M195 122q0-20 17-20t17 20z" fill="#5d8fc4"/><circle cx="212" cy="88" r="12" fill="#ffd9b0"/><path d="M199 88q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#251c2c"/><path d="M231 122q0-20 17-20t17 20z" fill="#c98a5b"/><circle cx="248" cy="88" r="12" fill="#ffd9b0"/><path d="M235 88q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#54382c"/><g transform="translate(104 66) scale(1.450)"><path d="M-17 34q0-20 17-20t17 20z" fill="#ff6b4a"/><circle cx="0" cy="0" r="12" fill="#ffd9b0"/><path d="M-13 0q0-14 13-14t13 14q-6-6-13-6t-13 6z" fill="#2a1a22"/></g><path d="M84 40l6-22 14 12 14-12 6 22z" fill="#ffd58a"/></svg><h3>輪流當爐主</h3><p>每人剛好當一次。爐主負責建 LINE 群、約時間和地點。</p></div>
+      <div><svg viewBox="0 0 280 150" aria-hidden="true"><rect x="34" y="10" width="78" height="134" rx="13" fill="#170a1c"/><rect x="40" y="18" width="66" height="118" rx="8" fill="#fff4e2"/><rect x="48" y="28" width="50" height="22" rx="8" fill="#06c755"/><rect x="48" y="58" width="38" height="7" rx="3.500" fill="#d9b9a8"/><rect x="48" y="71" width="46" height="7" rx="3.500" fill="#d9b9a8"/><circle cx="73" cy="108" r="17" fill="#ff6b4a"/><path d="M65 108l6 7 11-13" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/><path d="M126 76h34" stroke="#ffd58a" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/><path d="M166 66l14 10-14 10z" fill="#ffd58a"/><rect x="190" y="34" width="72" height="84" rx="8" fill="#fff4e2"/><path d="M190 42a8 8 0 0 1 8-8h56a8 8 0 0 1 8 8v12h-72z" fill="#ff6b4a"/><rect x="199" y="64" width="14" height="11" rx="3" fill="#ecd3bf"/><rect x="219" y="64" width="14" height="11" rx="3" fill="#ecd3bf"/><rect x="239" y="64" width="14" height="11" rx="3" fill="#ecd3bf"/><rect x="199" y="81" width="14" height="11" rx="3" fill="#ecd3bf"/><rect x="219" y="81" width="14" height="11" rx="3" fill="#06c755"/><rect x="239" y="81" width="14" height="11" rx="3" fill="#ecd3bf"/><rect x="199" y="98" width="14" height="11" rx="3" fill="#ecd3bf"/><rect x="219" y="98" width="14" height="11" rx="3" fill="#ecd3bf"/><rect x="239" y="98" width="14" height="11" rx="3" fill="#ecd3bf"/></svg><h3>約好和聚餐後回報</h3><p>在網站或 LINE 群都能回報，兩邊同步，工作小組隨時看得到。</p></div></div>
+      <p class="safe">電話只給當月同爐的人看，而且要本人同意。報名後名單確定，中途不加入也不退出。</p></div></section>
+    <section class="band when" id="plan"><div class="in"><h2>整體時程</h2><p>2026 年 12 月到 2027 年 11 月</p><div class="axis" aria-hidden="true"><span style="left:0.00%">12月</span><span style="left:8.49%">1月</span><span style="left:16.99%">2月</span><span style="left:24.66%">3月</span><span style="left:33.15%">4月</span><span style="left:41.37%">5月</span><span style="left:49.86%">6月</span><span style="left:58.08%">7月</span><span style="left:66.58%">8月</span><span style="left:75.07%">9月</span><span style="left:83.29%">10月</span><span style="left:91.78%">11月</span></div><ol class="plan"><li><div><b>網站開發</b><span>12/23–1/10</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="" style="left:6.03%;width:5.20%"></i></div><p>用假資料完成報名、分組、回報和 LINE 小幫手，並部署上線。</p></li><li><div><b>小規模試用</b><span>1/10–1/24</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="" style="left:10.96%;width:4.11%"></i></div><p>工作小組和少數同學實際操作，修正問題。</p></li><li><div><b>開放報名</b><span>1/25–2/25</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="key" style="left:15.07%;width:8.76%"></i></div><p>同學用 LINE 登入，在網站上填報名表。</p></li><li><div><b>核對名單與分爐</b><span>2/26–3/14</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="" style="left:23.84%;width:4.65%"></i></div><p>工作小組核對名單，一次排好 7 個月的分組與爐主，之後不再更動。</p></li><li><div><b>公布 4 月名單</b><span>3/15</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="key" style="left:28.49%;width:0.27%"></i></div><p>同學上網站或問 LINE 小幫手，查自己的爐友。</p></li><li><div><b>每月聚餐，共 7 次</b><span>4 月–10 月</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="key" style="left:33.15%;width:58.63%"></i></div><p>每月換一批爐友，由當月爐主約時間和地點。</p></li><li><div><b>公布下個月名單</b><span>4 月到 9 月，每月 18 日</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="key" style="left:37.81%;width:0.27%"></i><i class="key" style="left:46.03%;width:0.27%"></i><i class="key" style="left:54.52%;width:0.27%"></i><i class="key" style="left:62.74%;width:0.27%"></i><i class="key" style="left:71.23%;width:0.27%"></i><i class="key" style="left:79.73%;width:0.27%"></i></div><p>同時通知下個月爐主建立 LINE 群。</p></li><li><div><b>學生會交接</b><span>6/30</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="" style="left:57.81%;width:0.27%"></i></div><p>活動還有 4 個月，帳號和工作小組要一起交接。</p></li><li><div><b>刪除個人資料</b><span>11/30 前</span></div>
+    <div class="track" aria-hidden="true"><u style="left:8.49%"></u><u style="left:16.99%"></u><u style="left:24.66%"></u><u style="left:33.15%"></u><u style="left:41.37%"></u><u style="left:49.86%"></u><u style="left:58.08%"></u><u style="left:66.58%"></u><u style="left:75.07%"></u><u style="left:83.29%"></u><u style="left:91.78%"></u><i class="" style="left:91.78%;width:8.22%"></i></div><p>活動結束後 30 天內刪除報名資料。</p></li></ol></div></section>
+    <section class="band see"><div class="in"><h2>三個主要畫面</h2><div class="phones">
+    <figure><div class="phone"><div class="screen"><small>4 月</small><strong>第 11 爐</strong><em class="ok">已約好　4/28</em><a class="g">加入本月 LINE 群</a><p><b>曾美玲</b><i>爐主</i><br>113 屆 D 班</p><p><b>徐家豪</b><br>114 屆 C 班<span>加 LINE 好友</span></p><p><b>賴柏翰</b><br>90 屆 C 班<span>加 LINE 好友</span></p></div></div><figcaption><b>同學：我的分組</b>用 LINE 登入，查爐號、爐友和群組。</figcaption></figure>
+    <figure><div class="phone"><div class="screen"><q>我這個月有哪些成員？</q><s>4 月第 11 爐<br>【爐主】曾美玲<br>・徐家豪　114 屆<br>・賴柏翰　90 屆<br>・還有 4 位爐友</s><q>已約好 4/28 示範餐廳</q><s>收到！網站已同步更新。</s></div></div><figcaption><b>LINE 小幫手</b>私訊查爐友；爐主可以在群組直接回報。</figcaption></figure>
+    <figure><div class="phone"><div class="screen"><small>4 月，共 34 爐</small><div class="n"><b>4<br><u>未回報</u></b><b>5<br><u>已約好</u></b><b>25<br><u>已聚餐</u></b></div><p><b>第 12 爐　徐靜宜</b><br>還沒回報<span>複製提醒</span></p><p><b>第 23 爐　葉怡君</b><br>還沒回報<span>複製提醒</span></p></div></div><figcaption><b>工作小組：進度</b>看哪幾爐還沒回報，直接提醒爐主。</figcaption></figure></div></div></section>
+    <section class="band team" id="team"><div class="in"><h2>請管理團隊一起確認</h2><div class="cols">
+    <div><h3>目前做到哪裡</h3><ul><li>報名、查分組、爐主回報、進度總覽、自動分爐和 LINE 小幫手都已做出測試版。</li><li>目前只用假資料測試，還沒有收集任何同學的資料。</li><li>以 238 人試算，7 個月下來沒有人重複同爐，每人剛好當一次爐主。</li><li>還要建立正式帳號、部署上線，再用真的 LINE 測試。</li></ul></div>
+    <div><h3>想請大家決定</h3><ul><li>上面的時程是否可行？</li><li>工作小組由誰擔任，負責核對名單和提醒爐主？</li><li>6/30 學生會交接後，誰接手到 10 月？</li><li>學生會共用信箱和付款信用卡由誰管理？系統費用預估每月接近 0 元，但需要綁卡。</li></ul></div></div></div></section><footer class="foot">台大 EMBA 第23屆學生會　爐邊會工作小組</footer></main></body></html>
